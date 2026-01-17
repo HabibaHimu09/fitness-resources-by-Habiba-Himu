@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+
+body{
+    background-color: black;
+    color: white;
+}
+
+header{
+    max-width: 1060px;
+    margin: 0 auto;
+}
+
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 55px;
+    align-items: center;
+    align-content: center;
+}
+
+.nav-container h2{
+    color: #E6533C;
+    font-style: Italic;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    gap: 47px;
+    align-items: center;
+    border: 1px solid rgba(128, 128, 128, 0.851);
+    border-radius: 20px;
+    padding: 2px 5px;
+}
+
+.home-btn{
+    background-color: #E6533C;
+    padding: 5px 10px;
+    border-radius: 20px;
+
+}
+
+.nav-container span{
+    margin-right: 25px;
+    display: none;
+}
+
+
+.banner-container{
+    border: 2px solid red;
+    min-height: 400px;
+    padding: 10px;
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+
+
+.banner-left{
+    border: 2px solid green;
+    min-height: 200px;
+    padding: 10px;
+    width: 50%;
+}
+
+
+.banner-left h1{
+    font-size: 78px;
+}
+
+.banner-left p{
+    margin-top: 28px;
+    margin-bottom: 28px;
+}
+
+.btn-container button{
+    width: 200px;
+    height: 54px;
+    border-radius: 42px;
+    color: white;
+}
+
+
+
+/* Banner Right */
+.banner-right{
+    border: 2px solid yellow;
+    min-height: 200px;
+    padding: 10px;
+    width: 50%;
+    display: flex;
+    justify-content: end;
+    position: relative;
+}
+
+
+.banner-right img{
+    width: 55%;
+    object-fit: cover;
+}
+
+
+.tooltip{
+    background-color: rgba(128, 128, 128, 0.37);
+    position: absolute;
+    right: -2;
+    height: 70px;
+    width: 190px;
+
+    padding-left: 5px;
+    padding-top: 5px;
+    border-radius: 12px;
+    top: 17%;
+    margin-right: 0px;
+
+}
+
+.tooltip h2{
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.tooltip p{
+    font-size: 14px;
+    font-weight: normal;
+}
+
+
+.tooltip2{
+    background-color: rgba(128, 128, 128, 0.186);
+    position: absolute;
+    height: 70px;
+    width: 190px;
+
+    padding-left: 5px;
+    padding-top: 5px;
+    border-radius: 12px;
+    top: 70%;
+    left: 20%;
+    margin-right: 0px;
+
+}
+
+.tooltip2 h2{
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.tooltip2 p{
+    font-size: 14px;
+    font-weight: normal;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* responsive codes */
+@media screen and (max-width:500px) {
+    .menu{
+        display: none;
+    }
+
+    .nav-container span{
+    margin-right: 25px;
+    display: inline;
+}
+
+    
+}
+
+
+
+
+
+
+
+
