@@ -15,7 +15,7 @@ body{
 }
 
 header{
-    max-width: 1060px;
+    max-width: 1440px;
     margin: 0 auto;
 }
 
@@ -58,31 +58,28 @@ header{
 
 
 .banner-container{
-    border: 2px solid red;
-    min-height: 400px;
     padding: 10px;
     display: flex;
-    max-width: 1200px;
+    max-width: 1440px;
     margin: 0 auto;
-
 }
 
 
 .banner-left{
-    border: 2px solid green;
     min-height: 200px;
-    padding: 10px;
     width: 50%;
+    margin-top: 130px;
 }
 
 
 .banner-left h1{
-    font-size: 78px;
+    font-size: 95px;
 }
 
 .banner-left p{
     margin-top: 28px;
     margin-bottom: 28px;
+    color: grey;
 }
 
 .btn-container button{
@@ -96,7 +93,6 @@ header{
 
 /* Banner Right */
 .banner-right{
-    border: 2px solid yellow;
     min-height: 200px;
     padding: 10px;
     width: 50%;
@@ -115,14 +111,14 @@ header{
 .tooltip{
     background-color: rgba(128, 128, 128, 0.37);
     position: absolute;
-    right: -2;
+    right: -17%;
     height: 70px;
-    width: 190px;
+    width: 173px;
 
     padding-left: 5px;
     padding-top: 5px;
     border-radius: 12px;
-    top: 17%;
+    top: 30%;
     margin-right: 0px;
 
 }
@@ -139,18 +135,18 @@ header{
 
 
 .tooltip2{
-    background-color: rgba(128, 128, 128, 0.186);
+    background-color: rgba(128, 128, 128, 0.234);
     position: absolute;
     height: 70px;
-    width: 190px;
-
-    padding-left: 5px;
-    padding-top: 5px;
+    width: 173px;
+    padding:20px;
     border-radius: 12px;
     top: 70%;
     left: 20%;
-    margin-right: 0px;
-
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
 }
 
 .tooltip2 h2{
@@ -163,10 +159,70 @@ header{
     font-weight: normal;
 }
 
+.ball{
+    width: 50px;
+    height: 50px;
+    background-color: #E6533C;
+    border-radius: 50%;
+
 }
 
 
 
+
+
+/* Trainings and Exercises section */
+
+.grid-container{
+    max-width: 1440px;
+    min-height: 300px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 200px);
+}
+
+
+.box-2{
+    grid-column: 2/span 2 ;
+
+}
+
+
+.box-4{
+    grid-column: 1/span 2 ;
+
+}
+
+.grid-container img{
+    width: 100%;
+    height: 100%;
+    mix-blend-mode: multiply;
+}
+
+.grid-container div{
+    position: relative;
+}
+
+.grid-container>div>p{
+    position: absolute;
+    z-index: 50;
+    top: 0;
+    left: 10%;
+}
+
+
+
+
+
+
+
+
+.gap{
+    border: 1px solid yellow;
+    height: 500px;
+}
 
 
 
@@ -191,7 +247,40 @@ header{
     .nav-container span{
     margin-right: 25px;
     display: inline;
-}
+    }
+
+    .banner-container{
+        flex-direction: column;
+    }
+
+    .banner-right, .banner-left{
+        width: 100%;
+    }
+
+    .tooltip{
+        top: 25%;
+        left: 75%;
+    }
+
+    .grid-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .box-2{
+        grid-column: auto;
+
+    }
+
+    .box-4{
+        grid-column: auto;
+
+    }
+
+    .box-3, .box-6{
+        display: none;}
+
+
+
 
     
 }
